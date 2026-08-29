@@ -61,10 +61,10 @@ title: "STRUCTURE DES FICHIERS"
 
 ```bash
 # Exemple de contenu
-OPENAI_API_KEY=sk-...
-ANTHROPIC_API_KEY=sk-ant-...
-TELEGRAM_BOT_TOKEN=...
-GITHUB_TOKEN=...
+OPENAI_API_KEY=<your-openai-key>
+ANTHROPIC_API_KEY=<your-anthropic-key>
+TELEGRAM_BOT_TOKEN=<your-telegram-token>
+GITHUB_TOKEN=<your-github-token>
 ```
 
 | Propriété                    | Valeur                                                  |

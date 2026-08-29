@@ -35,7 +35,7 @@ mcp_servers:
       GITHUB_TOKEN: "${GITHUB_TOKEN}"
 
 # Dans .env :
-GITHUB_TOKEN=ghp_...
+GITHUB_TOKEN=<your-github-token>
 ```
 
 ---
