@@ -1,0 +1,17 @@
+# Build local MkDocs
+/site/
+
+# Environnements Python
+/.venv/
+/venv/
+__pycache__/
+*.py[cod]
+
+# OS / éditeurs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Exports locaux potentiellement volumineux
+/exports/*.pdf

@@ -1,0 +1,182 @@
+# ═══════════════════════════════════════════════════════════════════════════════
+# HERMES AGENT — ULTIMATE HANDBOOK
+# Configuration MkDocs avec Material Theme
+# ═══════════════════════════════════════════════════════════════════════════════
+
+site_name: HERMES AGENT
+site_description: Ultimate Handbook — Comprendre · Configurer · Automatiser · Maîtriser
+site_author: 0colocbob0-hermes
+site_url: https://0colocbob0-hermes.github.io/hermes-guide/
+
+# ───────────────────────────────────────────────────────────────────────────────
+# REPOSITORY
+# ───────────────────────────────────────────────────────────────────────────────
+
+repo_name: 0colocbob0-hermes/hermes-guide
+repo_url: https://github.com/0colocbob0-hermes/hermes-guide
+edit_uri: edit/main/docs/
+
+# ───────────────────────────────────────────────────────────────────────────────
+# COPYRIGHT
+# ───────────────────────────────────────────────────────────────────────────────
+
+copyright: |
+  &copy; 2026 Hermes Guide — Documentation technique sous licence CC BY-SA 4.0
+
+# ───────────────────────────────────────────────────────────────────────────────
+# THEME — MATERIAL FOR MKDOCS
+# ───────────────────────────────────────────────────────────────────────────────
+
+theme:
+  name: material
+  language: fr
+  logo: assets/images/hermes-mark.svg
+  favicon: assets/images/hermes-mark.svg
+
+  # Palette — Mode clair/sombre avec bascule
+  palette:
+    # Mode clair
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: amber
+      toggle:
+        icon: material/weather-night
+        name: Passer en mode sombre
+
+    # Mode sombre
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: amber
+      toggle:
+        icon: material/weather-sunny
+        name: Passer en mode clair
+
+  # Police
+  font:
+    text: Inter
+    code: JetBrains Mono
+
+  # Fonctionnalités
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.expand
+    - navigation.path
+    - navigation.top
+    - navigation.tracking
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.code.copy
+    - content.code.annotate
+    - content.tooltips
+    - toc.follow
+    - toc.integrate
+
+# ───────────────────────────────────────────────────────────────────────────────
+# CUSTOM CSS/JS
+# ───────────────────────────────────────────────────────────────────────────────
+
+extra_css:
+  - stylesheets/extra.css
+
+extra_javascript:
+  - https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js
+  - assets/js/mermaid-init.js
+
+# ───────────────────────────────────────────────────────────────────────────────
+# PLUGINS
+# ───────────────────────────────────────────────────────────────────────────────
+
+plugins:
+  - search:
+      lang:
+        - fr
+  - print-site:
+      enabled: true
+      print_page_title: Version imprimable
+      print_page_basename: print-site
+
+# ───────────────────────────────────────────────────────────────────────────────
+# MARKDOWN EXTENSIONS
+# ───────────────────────────────────────────────────────────────────────────────
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - toc:
+      permalink: true
+      toc_depth: 4
+  - tables
+  - footnotes
+  - attr_list
+  - md_in_html
+  - def_list
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+        # ───────────────────────────────────────────────────────────────────────────────
+        # NAVIGATION
+        # ───────────────────────────────────────────────────────────────────────────────
+
+
+nav:
+  - Accueil:
+      - index.md
+  - Démarrage:
+      - 01-presentation.md
+      - 02-installation.md
+      - 03-structure.md
+  - Configuration:
+      - 04-configuration.md
+      - 05-modeles.md
+      - 06-tools.md
+  - Extensions:
+      - 07-skills.md
+      - 08-mcp.md
+  - Automatisation:
+      - 09-memoire.md
+      - 10-automatisations.md
+      - 11-agents.md
+  - Méthodologie:
+      - 12-prompts.md
+      - 13-git-sauvegarde.md
+      - 14-securite.md
+  - Exploitation:
+      - 15-diagnostic.md
+      - 16-optimisation.md
+      - 17-cas-pratiques.md
+  - Avancé:
+      - 18-avance.md
+  - Références:
+      - 19-commandes.md
+      - 20-glossaire.md
+      - 21-roadmap.md
+
+# ───────────────────────────────────────────────────────────────────────────────
+# CUSTOMIZATION
+# ───────────────────────────────────────────────────────────────────────────────
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/0colocbob0-hermes/hermes-guide

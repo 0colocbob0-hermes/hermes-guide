@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-labelledby="title desc">
+  <title id="title">Hermes Agent</title>
+  <desc id="desc">Monogramme H dans un terminal indigo</desc>
+  <rect width="96" height="96" rx="22" fill="#1e1e2e"/>
+  <path d="M25 23v50M71 23v50M25 48h46" fill="none" stroke="#f5a623" stroke-linecap="round" stroke-width="10"/>
+  <circle cx="25" cy="23" r="5" fill="#89b4fa"/>
+  <circle cx="71" cy="23" r="5" fill="#89b4fa"/>
+</svg>

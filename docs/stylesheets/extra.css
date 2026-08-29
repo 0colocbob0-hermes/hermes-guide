@@ -1,0 +1,849 @@
+/* ═══════════════════════════════════════════════════════════════════════════
+   HERMES AGENT — ULTIMATE HANDBOOK
+   Feuille de style personnalisée
+   Design: Documentation technique moderne, sobre, élégante
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+/* ──────────────────────────────────────────────────────────────────────────
+   VARIABLES CSS — THÈME CLAIR
+   ────────────────────────────────────────────────────────────────────────── */
+
+:root {
+  /* Couleurs principales — Thème clair */
+  --md-primary-fg-color: #1e1e2e;
+  --md-primary-fg-color--light: #313244;
+  --md-primary-fg-color--dark: #11111b;
+  --md-primary-bg-color: #ffffff;
+  --md-primary-bg-color--light: #f5f5f5;
+  
+  /* Accent — Amber */
+  --md-accent-fg-color: #f5a623;
+  --md-accent-fg-color--transparent: #f5a6231a;
+  --md-accent-bg-color: #ffffff;
+  --md-accent-bg-color--light: #f5f5f5;
+  
+  /* Couleurs de texte */
+  --md-typeset-color: #333333;
+  --md-typeset-a-color: #0066cc;
+  --md-code-fg-color: #e0e0e0;
+  --md-code-bg-color: #2d2d2d;
+  
+  /* Admonitions */
+  --md-admonition-fg-color: #333333;
+  --md-admonition-bg-color: #ffffff;
+  
+  /* Badge colors */
+  --badge-native: #4ade80;
+  --badge-config: #60a5fa;
+  --badge-extension: #f472b6;
+  --badge-architecture: #fbbf24;
+  
+  /* Typography */
+  --md-text-font: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --md-code-font: "JetBrains Mono", "Fira Code", monospace;
+  
+  /* Espacement */
+  --md-spacing: 0.8rem;
+  
+  /* Border radius */
+  --md-border-radius: 6px;
+  --md-border-radius-lg: 12px;
+}
+
+/* ──────────────────────────────────────────────────────────────────────────
+   VARIABLES CSS — THÈME SOMBRE
+   ────────────────────────────────────────────────────────────────────────── */
+
+[data-md-color-scheme="slate"] {
+  /* Couleurs principales — Thème sombre */
+  --md-primary-fg-color: #1e1e2e;
+  --md-primary-fg-color--light: #313244;
+  --md-primary-fg-color--dark: #11111b;
+  --md-primary-bg-color: #cdd6f4;
+  --md-primary-bg-color--light: #a6adc8;
+  
+  /* Accent — Amber */
+  --md-accent-fg-color: #f5a623;
+  --md-accent-fg-color--transparent: #f5a6231a;
+  --md-accent-bg-color: #1e1e2e;
+  --md-accent-bg-color--light: #313244;
+  
+  /* Couleurs de texte */
+  --md-typeset-color: #cdd6f4;
+  --md-typeset-a-color: #89b4fa;
+  --md-code-fg-color: #cdd6f4;
+  --md-code-bg-color: #1e1e2e;
+  
+  /* Admonitions */
+  --md-admonition-fg-color: #cdd6f4;
+  --md-admonition-bg-color: #1e1e2e;
+  
+  /* Backgrounds */
+  --md-default-bg-color: #0f0f1a;
+  --md-default-bg-color--light: #1a1a2e;
+  --md-default-bg-color--lighter: #252542;
+  --md-default-bg-color--lightest: #313244;
+  
+  /* Code blocks in dark mode */
+  --md-code-hl-color: #f5a623;
+  --md-code-hl-comment-color: #6c7086;
+  --md-code-hl-punctuation-color: #89b4fa;
+  --md-code-hl-keyword-color: #cba6f7;
+  --md-code-hl-string-color: #a6e3a1;
+  --md-code-hl-function-color: #89b4fa;
+  --md-code-hl-constant-color: #f5a623;
+  --md-code-hl-variable-color: #cdd6f4;
+  --md-code-hl-number-color: #fab387;
+}
+
+/* ──────────────────────────────────────────────────────────────────────────
+   GLOBAL STYLES
+   ────────────────────────────────────────────────────────────────────────── */
+
+/* Body */
+body {
+  font-family: var(--md-text-font);
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--md-typeset-color);
+  background-color: var(--md-default-bg-color);
+}
+
+/* ──────────────────────────────────────────────────────────────────────────
+   HEADER / NAVIGATION
+   ────────────────────────────────────────────────────────────────────────── */
+
+/* Header principal */
+.md-header {
+  background-color: var(--md-primary-fg-color);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--md-default-bg-color--lightest);
+}
+
+/* Navigation tabs */
+.md-tabs {
+  background-color: var(--md-primary-fg-color--dark);
+  border-bottom: 1px solid var(--md-default-bg-color--lightest);
+}
+
+.md-tabs__item {
+  opacity: 0.85;
+  transition: opacity 0.2s ease;
+}
+
+.md-tabs__item:hover {
+  opacity: 1;
+}
+
+/* Navigation latérale */
+.md-sidebar {
+  background-color: var(--md-default-bg-color--light);
+}
+
+.md-sidebar__scrollwrap {
+  border-right: 1px solid var(--md-default-bg-color--lightest);
+}
+
+/* Liens de navigation */
+.md-nav__link:hover {
+  color: var(--md-accent-fg-color);
+}
+
+.md-nav__link--active {
+  color: var(--md-accent-fg-color);
+  font-weight: 600;
+}
+
+/* ──────────────────────────────────────────────────────────────────────────
+   CONTENU PRINCIPAL
+   ────────────────────────────────────────────────────────────────────────── */
+
+/* Titre principal */
+.md-typeset h1 {
+  font-family: var(--md-text-font);
+  font-weight: 700;
+  color: var(--md-typeset-color);
+  border-bottom: 3px solid var(--md-accent-fg-color);
+  padding-bottom: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Titres de section */
+.md-typeset h2 {
+  font-weight: 600;
+  border-bottom: 2px solid var(--md-default-bg-color--lightest);
+  padding-bottom: 0.3rem;
+}
+
+.md-typeset h3 {
+  font-weight: 600;
+}
+
+/* Liens */
+.md-typeset a {
+  color: var(--md-typeset-a-color);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.md-typeset a:hover {
+  color: var(--md-accent-fg-color);
+  text-decoration: underline;
+}
+
+/* ──────────────────────────────────────────────────────────────────────────
+   BLOCS DE CODE
+   ────────────────────────────────────────────────────────────────────────── */
+
+/* Conteneur de code */
+.md-typeset pre {
+  border-radius: var(--md-border-radius-lg);
+  border: 1px solid var(--md-default-bg-color--lightest);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin: 1.5rem 0;
+}
+
+/* Blocs de code inline */
+.md-typeset code {
+  font-family: var(--md-code-font);
+  font-size: 0.85em;
+  background-color: var(--md-code-bg-color);
+  color: var(--md-code-fg-color);
+  padding: 0.2em 0.4em;
+  border-radius: 4px;
+  border: 1px solid var(--md-default-bg-color--lightest);
+}
+
+/* Blocs de code avec coloration */
+.md-typeset pre > code {
+  padding: 1rem;
+  display: block;
+  overflow-x: auto;
+}
+
+/* Bouton de copie */
+.md-clipboard {
+  color: var(--md-default-bg-color--lighter);
+  transition: color 0.2s ease;
+}
+
+.md-clipboard:hover {
+  color: var(--md-accent-fg-color);
+}
+
+/* Annotations de code */
+.md-annotation {
+  background-color: var(--md-accent-fg-color--transparent);
+  border: 1px solid var(--md-accent-fg-color);
+  border-radius: 4px;
+  padding: 0.2em 0.5em;
+  font-size: 0.75em;
+}
+
+/* ──────────────────────────────────────────────────────────────────────────
+   TABLEAUX
+   ────────────────────────────────────────────────────────────────────────── */
+
+.md-typeset table:not([class]) {
+  border: 1px solid var(--md-default-bg-color--lightest);
+  border-radius: var(--md-border-radius);
+  overflow: hidden;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+}
+
+.md-typeset table:not([class]) thead {
+  background-color: var(--md-default-bg-color--lightest);
+}
+
+.md-typeset table:not([class]) th {
+  font-weight: 600;
+  color: var(--md-typeset-color);
+  padding: 0.75rem 1rem;
+  border-bottom: 2px solid var(--md-default-bg-color--lighter);
+}
+
+.md-typeset table:not([class]) td {
+  padding: 0.6rem 1rem;
+  border-top: 1px solid var(--md-default-bg-color--lightest);
+}
+
+.md-typeset table:not([class]) tr:hover {
+  background-color: var(--md-default-bg-color--light);
+}
+
+/* Tableau responsive */
+.md-typeset__scrollwrap {
+  border-radius: var(--md-border-radius);
+}
+
+/* ──────────────────────────────────────────────────────────────────────────
+   ADMONITIONS (ENCARTS)
+   ────────────────────────────────────────────────────────────────────────── */
+
+.md-typeset .admonition {
+  border-radius: var(--md-border-radius-lg);
+  border: none;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin: 1.5rem 0;
+  background-color: var(--md-admonition-bg-color);
+}
+
+.md-typeset .admonition-title {
+  font-weight: 600;
+  border-radius: var(--md-border-radius-lg) var(--md-border-radius-lg) 0 0;
+  padding: 0.75rem 1rem;
+}
+
+.md-typeset .admonition-title::before {
+  width: 1.2rem;
+  height: 1.2rem;
+}
+
+/* Note */
+.md-typeset .admonition.note,
+.md-typeset details.note {
+  border-left: 4px solid #2196f3;
+}
+
+.md-typeset .admonition.note > .admonition-title,
+.md-typeset details.note > summary {
+  background-color: #2196f31a;
+  color: #2196f3;
+}
+
+/* Tip */
+.md-typeset .admonition.tip,
+.md-typeset details.tip {
+  border-left: 4px solid #4caf50;
+}
+
+.md-typeset .admonition.tip > .admonition-title,
+.md-typeset details.tip > summary {
+  background-color: #4caf501a;
+  color: #4caf50;
+}
+
+/* Warning */
+.md-typeset .admonition.warning,
+.md-typeset details.warning {
+  border-left: 4px solid #ff9800;
+}
+
+.md-typeset .admonition.warning > .admonition-title,
+.md-typeset details.warning > summary {
+  background-color: #ff98001a;
+  color: #ff9800;
+}
+
+/* Danger */
+.md-typeset .admonition.danger,
+.md-typeset details.danger {
+  border-left: 4px solid #f44336;
+}
+
+.md-typeset .admonition.danger > .admonition-title,
+.md-typeset details.danger > summary {
+  background-color: #f443361a;
+  color: #f44336;
+}
+
+/* Info */
+.md-typeset .admonition.info,
+.md-typeset details.info {
+  border-left: 4px solid #00bcd4;
+}
+
+.md-typeset .admonition.info > .admonition-title,
+.md-typeset details.info > summary {
+  background-color: #00bcd41a;
+  color: #00bcd4;
+}
+
+/* Example */
+.md-typeset .admonition.example,
+.md-typeset details.example {
+  border-left: 4px solid #9c27b0;
+}
+
+.md-typeset .admonition.example > .admonition-title,
+.md-typeset details.example > summary {
+  background-color: #9c27b01a;
+  color: #9c27b0;
+}
+
+/* Question */
+.md-typeset .admonition.question,
+.md-typeset details.question {
+  border-left: 4px solid #673ab7;
+}
+
+.md-typeset .admonition.question > .admonition-title,
+.md-typeset details.question > summary {
+  background-color: #673ab71a;
+  color: #673ab7;
+}
+
+/* ──────────────────────────────────────────────────────────────────────────
+   BADGES HERMES
+   ────────────────────────────────────────────────────────────────────────── */
+
+.hermes-badge {
+  display: inline-block;
+  padding: 0.2em 0.6em;
+  font-size: 0.75em;
+  font-weight: 600;
+  border-radius: 4px;
+  margin-right: 0.5em;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.hermes-badge--native {
+  background-color: var(--badge-native);
+  color: #000000;
+}
+
+.hermes-badge--config {
+  background-color: var(--badge-config);
+  color: #000000;
+}
+
+.hermes-badge--extension {
+  background-color: var(--badge-extension);
+  color: #000000;
+}
+
+.hermes-badge--architecture {
+  background-color: var(--badge-architecture);
+  color: #000000;
+}
+
+/* ──────────────────────────────────────────────────────────────────────────
+   CHECKLISTS
+   ────────────────────────────────────────────────────────────────────────── */
+
+.md-typeset .task-list-item {
+  list-style: none;
+  margin: 0.5rem 0;
+}
+
+.md-typeset .task-list-item input[type="checkbox"] {
+  margin-right: 0.5rem;
+  accent-color: var(--md-accent-fg-color);
+}
+
+.md-typeset .task-list-item input[type="checkbox"]:checked + .task-list-item-label {
+  text-decoration: line-through;
+  color: var(--md-default-bg-color--lighter);
+}
+
+/* ──────────────────────────────────────────────────────────────────────────
+   MERMAID DIAGRAMS
+   ────────────────────────────────────────────────────────────────────────── */
+
+.mermaid {
+  text-align: center;
+  margin: 2rem 0;
+  padding: 1rem;
+  background-color: var(--md-default-bg-color--light);
+  border-radius: var(--md-border-radius-lg);
+  border: 1px solid var(--md-default-bg-color--lightest);
+}
+
+/* ──────────────────────────────────────────────────────────────────────────
+   HERO SECTION (PAGE D'ACCUEIL)
+   ────────────────────────────────────────────────────────────────────────── */
+
+.hero-section {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: linear-gradient(135deg, var(--md-primary-fg-color) 0%, var(--md-primary-fg-color--dark) 100%);
+  border-radius: var(--md-border-radius-lg);
+  margin-bottom: 2rem;
+  color: var(--md-primary-bg-color);
+}
+
+.hero-section h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+  border: none;
+}
+
+.hero-section .subtitle {
+  font-size: 1.5rem;
+  font-weight: 300;
+  opacity: 0.9;
+  margin-bottom: 1rem;
+}
+
+.hero-section .tagline {
+  font-size: 1rem;
+  opacity: 0.7;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* ──────────────────────────────────────────────────────────────────────────
+   CARTES DE NAVIGATION (PAGE D'ACCUEIL)
+   ────────────────────────────────────────────────────────────────────────── */
+
+.nav-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin: 2rem 0;
+}
+
+.nav-card {
+  background-color: var(--md-default-bg-color--light);
+  border: 1px solid var(--md-default-bg-color--lightest);
+  border-radius: var(--md-border-radius-lg);
+  padding: 1.5rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.nav-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  border-color: var(--md-accent-fg-color);
+}
+
+.nav-card__icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.nav-card__title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: var(--md-typeset-color);
+}
+
+.nav-card__description {
+  font-size: 0.9rem;
+  color: var(--md-default-bg-color--lighter);
+  line-height: 1.6;
+}
+
+/* ──────────────────────────────────────────────────────────────────────────
+   PARCOURS (PAGE D'ACCUEIL)
+   ────────────────────────────────────────────────────────────────────────── */
+
+.pathways {
+  margin: 3rem 0;
+}
+
+.pathway {
+  background-color: var(--md-default-bg-color--light);
+  border: 1px solid var(--md-default-bg-color--lightest);
+  border-radius: var(--md-border-radius-lg);
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.pathway__title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--md-accent-fg-color);
+  margin-bottom: 1rem;
+}
+
+.pathway__steps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.pathway__step {
+  background-color: var(--md-default-bg-color--lightest);
+  padding: 0.4em 0.8em;
+  border-radius: 4px;
+  font-size: 0.9em;
+}
+
+.pathway__arrow {
+  color: var(--md-default-bg-color--lighter);
+  font-weight: bold;
+}
+
+/* ──────────────────────────────────────────────────────────────────────────
+   COMMANDES IMPORTANTES
+   ────────────────────────────────────────────────────────────────────────── */
+
+.command-block {
+  background-color: var(--md-default-bg-color--light);
+  border: 1px solid var(--md-default-bg-color--lightest);
+  border-radius: var(--md-border-radius-lg);
+  padding: 1rem;
+  margin: 1rem 0;
+}
+
+.command-block__header {
+  font-weight: 600;
+  color: var(--md-accent-fg-color);
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.command-block__command {
+  font-family: var(--md-code-font);
+  background-color: var(--md-code-bg-color);
+  color: var(--md-code-fg-color);
+  padding: 0.75rem 1rem;
+  border-radius: var(--md-border-radius);
+  margin: 0.5rem 0;
+  overflow-x: auto;
+}
+
+.command-block__description {
+  font-size: 0.9rem;
+  color: var(--md-default-bg-color--lighter);
+  margin-top: 0.5rem;
+}
+
+/* ──────────────────────────────────────────────────────────────────────────
+   TABLE DES MATIÈRES FLOTTANTE
+   ────────────────────────────────────────────────────────────────────────── */
+
+.md-sidebar--secondary .md-sidebar__scrollwrap {
+  background-color: var(--md-default-bg-color--light);
+  border-radius: var(--md-border-radius);
+  padding: 1rem;
+}
+
+.md-sidebar--secondary .md-nav__title {
+  font-weight: 600;
+  color: var(--md-accent-fg-color);
+}
+
+/* ──────────────────────────────────────────────────────────────────────────
+   PIED DE PAGE
+   ────────────────────────────────────────────────────────────────────────── */
+
+.md-footer {
+  background-color: var(--md-primary-fg-color--dark);
+  border-top: 1px solid var(--md-default-bg-color--lightest);
+}
+
+.md-footer-meta {
+  background-color: var(--md-primary-fg-color--darker);
+}
+
+/* Boutons précédent/suivant */
+.md-footer__inner {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 0;
+}
+
+.md-footer__previous,
+.md-footer__next {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  background-color: var(--md-default-bg-color--lightest);
+  border-radius: var(--md-border-radius);
+  transition: background-color 0.2s ease;
+}
+
+.md-footer__previous:hover,
+.md-footer__next:hover {
+  background-color: var(--md-accent-fg-color--transparent);
+}
+
+/* ──────────────────────────────────────────────────────────────────────────
+   BOUTON RETOUR EN HAUT
+   ────────────────────────────────────────────────────────────────────────── */
+
+.md-top {
+  background-color: var(--md-accent-fg-color);
+  color: #000000;
+  border-radius: 50%;
+  width: 2.5rem;
+  height: 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease;
+}
+
+.md-top:hover {
+  transform: translateY(-2px);
+}
+
+/* ──────────────────────────────────────────────────────────────────────────
+   RECHERCHE
+   ────────────────────────────────────────────────────────────────────────── */
+
+.md-search {
+  background-color: transparent;
+}
+
+.md-search__form {
+  background-color: var(--md-default-bg-color--lightest);
+  border-radius: var(--md-border-radius);
+  border: 1px solid transparent;
+  transition: border-color 0.2s ease;
+}
+
+.md-search__form:hover {
+  border-color: var(--md-accent-fg-color);
+}
+
+.md-search__input {
+  color: var(--md-typeset-color);
+}
+
+.md-search__input::placeholder {
+  color: var(--md-default-bg-color--lighter);
+}
+
+.md-search__options {
+  background-color: var(--md-default-bg-color--light);
+  border: 1px solid var(--md-default-bg-color--lightest);
+  border-radius: var(--md-border-radius);
+}
+
+.md-search__suggestion {
+  color: var(--md-typeset-color);
+}
+
+.md-search__suggestion mark {
+  color: var(--md-accent-fg-color);
+  font-weight: 600;
+}
+
+/* ──────────────────────────────────────────────────────────────────────────
+   RESPONSIVE
+   ────────────────────────────────────────────────────────────────────────── */
+
+@media screen and (max-width: 76.25em) {
+  .hero-section h1 {
+    font-size: 2rem;
+  }
+  
+  .hero-section .subtitle {
+    font-size: 1.25rem;
+  }
+  
+  .nav-cards {
+    grid-template-columns: 1fr;
+  }
+  
+  .pathway__steps {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .pathway__arrow {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 60em) {
+  .md-tabs {
+    display: none;
+  }
+  
+  .md-header__inner {
+    padding: 0.5rem;
+  }
+}
+
+/* ──────────────────────────────────────────────────────────────────────────
+   IMPRESSION (POUR PDF)
+   ────────────────────────────────────────────────────────────────────────── */
+
+@media print {
+  .md-header,
+  .md-tabs,
+  .md-sidebar,
+  .md-footer,
+  .md-top {
+    display: none !important;
+  }
+  
+  .md-main {
+    max-width: 100% !important;
+  }
+  
+  .md-typeset pre {
+    break-inside: avoid;
+  }
+  
+  .md-typeset table {
+    break-inside: avoid;
+  }
+  
+  .md-typeset .admonition {
+    break-inside: avoid;
+  }
+  
+  a {
+    text-decoration: none;
+    color: inherit;
+  }
+  
+  a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 0.8em;
+  }
+}
+
+/* ──────────────────────────────────────────────────────────────────────────
+   ANIMATIONS SUBTILES
+   ────────────────────────────────────────────────────────────────────────── */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.md-typeset .admonition {
+  animation: fadeIn 0.3s ease;
+}
+
+.md-typeset pre {
+  animation: fadeIn 0.3s ease;
+}
+
+/* ──────────────────────────────────────────────────────────────────────────
+   SCROLLBAR PERSONNALISÉE
+   ────────────────────────────────────────────────────────────────────────── */
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--md-default-bg-color--light);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--md-default-bg-color--lightest);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--md-accent-fg-color--transparent);
+}
+
+/* ──────────────────────────────────────────────────────────────────────────
+   FIN DU CSS
+   ────────────────────────────────────────────────────────────────────────── */
