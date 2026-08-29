@@ -17,7 +17,7 @@ http://127.0.0.1:8000
 
 ### Étape 3 : Accéder à la version imprimable
 
-Le plugin print-site ajoute un lien "Print Site" dans la navigation.
+Le plugin print-site ajoute un lien "Version imprimable" dans la navigation.
 Cliquez dessus pour afficher tout le guide sur une seule page.
 
 OU

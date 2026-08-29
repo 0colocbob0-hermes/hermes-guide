@@ -4,6 +4,14 @@
 
 STATUS=SUCCÈS
 
+# PUBLICATION
+GITHUB_REPOSITORY=https://github.com/0colocbob0-hermes/hermes-guide
+GITHUB_PAGES=https://0colocbob0-hermes.github.io/hermes-guide/
+GITHUB_PAGES_STATUS=HTTP 200
+GITHUB_ACTIONS_RUN=https://github.com/0colocbob0-hermes/hermes-guide/actions
+GITHUB_ACTIONS_STATUS=SUCCÈS
+DEPLOYMENT_MODE=GitHub Actions → GitHub Pages
+
 # FICHIERS SOURCES
 SOURCE_ORIGINAL_MODIFIED=NO
 SOURCE_COPIED=YES (source/hermes-guide-ultime.md)
@@ -11,7 +19,9 @@ SOURCE_COPIED=YES (source/hermes-guide-ultime.md)
 # SITE HTML
 HTML_BUILD=SUCCÈS
 HTML_INDEX=C:\hermes-guide\site\index.html
-HTML_CHAPTERS=21 chapitres générés
+HTML_CHAPTERS=21 chapitres générés + accueil + page imprimable + 404
+SITE_VALIDATION=SUCCÈS (24 fichiers HTML, aucun lien local cassé)
+SOURCE_SHA256=705A79DFEB1954F76871F43F0D95EEA2FDB22A986C980EE55027A4826815DD88
 
 # PDF
 PDF_BUILD=MANUEL (via navigateur recommandé)
@@ -29,10 +39,10 @@ LIGHT_MODE=OUI
 DARK_MODE=OUI
 MERMAID=OUI (support via CDN)
 BROKEN_LINKS=AUCUN (vérifié au build)
-BUILD_WARNINGS=AUCUN
+BUILD_WARNINGS=NOTICE (alerte de compatibilité future MkDocs 2.0 émise par Material; build strict réussi)
 
-# QUALITÉ VISUELLE
-VISUAL_QA=
+# QUALITÉ VISUELLE (contrôle statique)
+VISUAL_QA=Contrôle statique du rendu et des assets
   ✅ Navigation hiérarchique fonctionnelle
   ✅ Menu latéral fixe
   ✅ Table des matières par chapitre

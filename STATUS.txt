@@ -1,4 +1,8 @@
 STATUS=SUCCÈS
+GITHUB_REPOSITORY=https://github.com/0colocbob0-hermes/hermes-guide
+GITHUB_PAGES=https://0colocbob0-hermes.github.io/hermes-guide/
+GITHUB_PAGES_STATUS=HTTP 200
+GITHUB_ACTIONS_STATUS=SUCCÈS
 SOURCE_ORIGINAL_MODIFIED=NO
 HTML_BUILD=SUCCÈS (mkdocs build)
 HTML_INDEX=C:\hermes-guide\site\index.html
@@ -9,9 +13,9 @@ SEARCH=OUI (full-text locale)
 LIGHT_MODE=OUI
 DARK_MODE=OUI
 MERMAID=OUI (support CDN)
-BROKEN_LINKS=AUCUN
-BUILD_WARNINGS=AUCUN
-VISUAL_QA=OK
+BROKEN_LINKS=AUCUN (contrôle local automatisé)
+BUILD_WARNINGS=NOTICE (compatibilité future MkDocs 2.0; build strict réussi)
+VISUAL_QA=Contrôle statique OK (navigateur headless indisponible localement)
 
 STRUCTURE:
 C:\hermes-guide\
