@@ -84,11 +84,15 @@ async def call_with_fallback(prompt):
 
 ### Pattern : Pipeline
 
+```mermaid
+flowchart LR
+    A[Extract] -->|raw_data| B[Transform]
+    B -->|cleaned_data| C[Analyze]
+    C -->|insights| D[Report]
+    D -.->|feedback / retry| A
 ```
-┌─────────┐    ┌─────────┐    ┌─────────┐    ┌─────────┐
-│ Extract │───▶│ Transform│───▶│ Analyze │───▶│ Report  │
-└─────────┘    └─────────┘    └─────────┘    └─────────┘
-```
+
+Le pipeline sépare clairement la collecte, la préparation, l’analyse et la restitution. La boucle de retour permet de relancer la collecte lorsqu’une validation échoue.
 
 ```yaml
 # Pipeline configuration
